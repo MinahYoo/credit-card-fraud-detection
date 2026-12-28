@@ -1,0 +1,8 @@
+model,train_seconds
+Logistic,0.87
+LDA,0.27
+glmnet,30.15
+RF,14.61
+XGBoost,0.37
+LightGBM,0.5
+NeuralNet,10.01

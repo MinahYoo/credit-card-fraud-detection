@@ -1,0 +1,7 @@
+data/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.pytest_cache/
+.DS_Store
